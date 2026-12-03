@@ -1,0 +1,37 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+#include <algorithm>
+using namespace std ;
+
+int main () {
+    double num1 ,num2 ;
+    string opr ;
+    cout << "Enter First Number : " ;
+    cin >> num1 ;
+    cout << "Enter Operator : " ;
+    cin >> opr ;
+    cout << "Enter Second Number : " ;
+    cin >> num2 ;
+    if (opr == "+") {
+        cout << "Result = " << num1 + num2 << "\n" ;
+    }
+    else if (opr == "-") {
+        cout << "Result = " << num1 - num2 << '\n' ;
+    }
+    else if (opr == "*") {
+        cout << "Result = " << num1 * num2 << '\n' ;
+    }
+    else if (opr == "/") {
+        if (num2 == 0) {
+            cout << "Cannot divide by zero" << "\n" ;
+        }
+        else {
+            cout << "Result = " <<  num1 / num2 << '\n' ;
+        }
+    }
+    else {
+        cout << "Invalid Operator" << "\n" ;
+    }
+    return 0 ;
+}
